@@ -24,6 +24,7 @@
 | [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Backtracking
 |  |
@@ -37,6 +38,7 @@
 | [0047-permutations-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0088-merge-sorted-array) |
 ## Math
 |  |
 | ------- |
@@ -83,6 +85,7 @@
 | [0031-next-permutation](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Binary Search
 |  |
