@@ -1,4 +1,5 @@
 #include <vector>
+#include <unordered_set>
 #include <algorithm>
 
 using namespace std;
@@ -6,38 +7,28 @@ using namespace std;
 class Solution {
 public:
     vector<vector<int>> permuteUnique(vector<int>& nums) {
-        sort(nums.begin(), nums.end());
         vector<vector<int>> result;
-        vector<int> path;
-        vector<bool> used(nums.size(), false);
-        
-        backtrack(nums, used, path, result);
+        backtrack(0, nums, result);
         return result;
     }
 
 private:
-    void backtrack(const vector<int>& nums, vector<bool>& used, 
-                   vector<int>& path, vector<vector<int>>& result) {
-        if (path.size() == nums.size()) {
-            result.push_back(path);
+    void backtrack(int start, vector<int>& nums, vector<vector<int>>& result) {
+        if (start == nums.size()) {
+            result.push_back(nums);
             return;
         }
         
-        for (int i = 0; i < nums.size(); ++i) {
-            if (used[i]) continue;
-            
-            // Skip duplicate elements at the same recursion depth
-            if (i > 0 && nums[i] == nums[i - 1] && !used[i - 1]) {
+        unordered_set<int> seen;
+        for (int i = start; i < nums.size(); ++i) {
+            if (seen.count(nums[i])) {
                 continue;
             }
+            seen.insert(nums[i]);
             
-            used[i] = true;
-            path.push_back(nums[i]);
-            
-            backtrack(nums, used, path, result);
-            
-            path.pop_back();
-            used[i] = false;
+            swap(nums[start], nums[i]);
+            backtrack(start + 1, nums, result);
+            swap(nums[start], nums[i]);
         }
     }
 };
