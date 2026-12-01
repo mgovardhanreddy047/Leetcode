@@ -12,6 +12,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0036-valid-sudoku) |
+| [0046-permutations](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
@@ -19,6 +20,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0047-permutations-ii) |
 ## Sorting
 |  |
