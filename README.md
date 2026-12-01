@@ -37,6 +37,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0078-subsets) |
@@ -83,6 +84,7 @@
 | [0013-roman-to-integer](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
 | [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 ## Divide and Conquer
@@ -94,6 +96,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0064-minimum-path-sum) |
 ## Trie
@@ -193,4 +196,5 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
