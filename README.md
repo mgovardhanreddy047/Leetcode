@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0001-two-sum) |
 | [0047-permutations-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
@@ -28,6 +29,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
 ## String
 |  |
