@@ -64,6 +64,7 @@
 | [0171-excel-sheet-column-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
+| [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 ## Matrix
 |  |
 | ------- |
@@ -100,6 +101,7 @@
 | [0171-excel-sheet-column-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0344-reverse-string](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0709-to-lower-case) |
 ## Divide and Conquer
@@ -115,6 +117,7 @@
 | [0053-maximum-subarray](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0072-edit-distance) |
+| [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -219,6 +222,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0022-generate-parentheses) |
+| [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 ## String Matching
 |  |
 | ------- |
@@ -235,4 +239,12 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Recursion
+|  |
+| ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+## Memoization
+|  |
+| ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 <!---LeetCode Topics End-->
