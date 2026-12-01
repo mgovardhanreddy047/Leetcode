@@ -20,6 +20,7 @@
 | [0054-spiral-matrix](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Backtracking
 |  |
@@ -35,6 +36,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Matrix
 |  |
