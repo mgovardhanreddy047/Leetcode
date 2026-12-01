@@ -22,12 +22,14 @@
 | [0064-minimum-path-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0078-subsets) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Backtracking
 |  |
 | ------- |
 | [0046-permutations](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0047-permutations-ii) |
+| [0078-subsets](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0078-subsets) |
 ## Sorting
 |  |
 | ------- |
@@ -98,4 +100,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
