@@ -368,6 +368,7 @@
 | [0445-add-two-numbers-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0705-design-hashset](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0706-design-hashmap) |
+| [0725-split-linked-list-in-parts](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0725-split-linked-list-in-parts) |
 ## Tournament Sort
 |  |
 | ------- |
