@@ -87,6 +87,7 @@
 | [0022-generate-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0058-length-of-last-word) |
 | [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 ## Divide and Conquer
 |  |
