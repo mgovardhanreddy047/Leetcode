@@ -26,6 +26,7 @@
 | [0078-subsets](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Backtracking
 |  |
@@ -41,6 +42,7 @@
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 ## Math
 |  |
 | ------- |
@@ -66,6 +68,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
+| [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -112,4 +115,8 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0078-subsets) |
+## Greedy
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 <!---LeetCode Topics End-->
