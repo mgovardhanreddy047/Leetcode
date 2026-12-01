@@ -18,6 +18,7 @@
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Backtracking
 |  |
@@ -40,6 +41,7 @@
 | [0036-valid-sudoku](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0059-spiral-matrix-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -79,4 +81,5 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0059-spiral-matrix-ii) |
 <!---LeetCode Topics End-->
