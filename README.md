@@ -11,6 +11,7 @@
 | [0031-next-permutation](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0036-valid-sudoku) |
 | [0047-permutations-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
@@ -31,11 +32,13 @@
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0001-two-sum) |
+| [0036-valid-sudoku](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
 ## String
 |  |
