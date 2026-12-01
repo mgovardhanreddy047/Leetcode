@@ -17,6 +17,7 @@
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0053-maximum-subarray) |
+| [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -31,6 +32,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
+| [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Matrix
 |  |
 | ------- |
@@ -65,6 +67,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0031-next-permutation) |
+| [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Binary Search
 |  |
 | ------- |
