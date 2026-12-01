@@ -31,6 +31,7 @@
 | [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0318-maximum-product-of-word-lengths](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
+| [0705-design-hashset](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0705-design-hashset) |
 | [0912-sort-an-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0912-sort-an-array) |
 | [1122-relative-sort-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1122-relative-sort-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -97,6 +98,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0290-word-pattern) |
+| [0705-design-hashset](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0705-design-hashset) |
 | [1122-relative-sort-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1122-relative-sort-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -321,6 +323,7 @@
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [0705-design-hashset](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0705-design-hashset) |
 ## Sliding Window
 |  |
 | ------- |
@@ -360,6 +363,7 @@
 | [0237-delete-node-in-a-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0445-add-two-numbers-ii) |
+| [0705-design-hashset](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0705-design-hashset) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -369,4 +373,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
