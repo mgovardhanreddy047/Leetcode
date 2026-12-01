@@ -28,6 +28,7 @@
 | [0088-merge-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
 | [0912-sort-an-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0912-sort-an-array) |
 ## Backtracking
 |  |
@@ -51,6 +52,7 @@
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
 ## Matrix
 |  |
 | ------- |
@@ -142,4 +144,24 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0912-sort-an-array) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
