@@ -67,6 +67,7 @@
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
 | [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [1154-day-of-the-year](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1154-day-of-the-year) |
 ## Matrix
 |  |
 | ------- |
@@ -113,6 +114,7 @@
 | [0290-word-pattern](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0709-to-lower-case) |
+| [1154-day-of-the-year](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1154-day-of-the-year) |
 ## Divide and Conquer
 |  |
 | ------- |
