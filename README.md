@@ -294,6 +294,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0143-reorder-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0203-remove-linked-list-elements) |
+| [0206-reverse-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 ## Memoization
 |  |
@@ -349,6 +350,7 @@
 | [0143-reorder-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0203-remove-linked-list-elements) |
+| [0206-reverse-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0206-reverse-linked-list) |
 ## Tournament Sort
 |  |
 | ------- |
