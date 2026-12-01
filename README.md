@@ -35,6 +35,7 @@
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1184-distance-between-bus-stops](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1184-distance-between-bus-stops) |
 | [1207-unique-number-of-occurrences](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1207-unique-number-of-occurrences) |
+| [1598-crawler-log-folder](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Backtracking
 |  |
 | ------- |
@@ -118,6 +119,7 @@
 | [0709-to-lower-case](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0709-to-lower-case) |
 | [1154-day-of-the-year](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1154-day-of-the-year) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1598-crawler-log-folder](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -233,6 +235,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0020-valid-parentheses) |
+| [1598-crawler-log-folder](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Bracket Sequences
 |  |
 | ------- |
