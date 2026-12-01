@@ -41,6 +41,7 @@
 | [0046-permutations](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0078-subsets) |
+| [0257-binary-tree-paths](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Sorting
 |  |
 | ------- |
@@ -105,6 +106,7 @@
 | [0205-isomorphic-strings](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0709-to-lower-case) |
 ## Divide and Conquer
@@ -250,4 +252,16 @@
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+## Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0257-binary-tree-paths) |
+## Depth-First Search
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0257-binary-tree-paths) |
+## Binary Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
