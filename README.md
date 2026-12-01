@@ -51,6 +51,7 @@
 | [0088-merge-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0242-valid-anagram) |
 | [0912-sort-an-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0912-sort-an-array) |
 | [1122-relative-sort-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1122-relative-sort-array) |
 ## Math
@@ -81,6 +82,7 @@
 | [0036-valid-sudoku](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0242-valid-anagram) |
 | [1122-relative-sort-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 ## String
@@ -102,6 +104,7 @@
 | [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [0242-valid-anagram](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0709-to-lower-case) |
 ## Divide and Conquer
