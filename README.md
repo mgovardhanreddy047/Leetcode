@@ -21,6 +21,7 @@
 | [0059-spiral-matrix-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Backtracking
 |  |
@@ -32,6 +33,7 @@
 | ------- |
 | [0047-permutations-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
 ## Math
 |  |
 | ------- |
@@ -76,6 +78,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Binary Search
 |  |
@@ -87,4 +90,12 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0059-spiral-matrix-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
