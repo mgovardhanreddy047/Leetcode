@@ -19,6 +19,7 @@
 | [0053-maximum-subarray](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 ## Backtracking
 |  |
@@ -42,6 +43,7 @@
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0064-minimum-path-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -61,6 +63,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0053-maximum-subarray) |
+| [0064-minimum-path-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0064-minimum-path-sum) |
 ## Trie
 |  |
 | ------- |
