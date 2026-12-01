@@ -276,6 +276,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 ## Memoization
 |  |
@@ -318,4 +319,5 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
