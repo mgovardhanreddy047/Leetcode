@@ -13,6 +13,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0048-rotate-image) |
@@ -152,6 +153,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0072-edit-distance) |
@@ -170,6 +172,7 @@
 | [0027-remove-element](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -272,6 +275,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0316-remove-duplicate-letters) |
@@ -341,6 +345,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0316-remove-duplicate-letters) |
 ## Euclidean Algorithm
 |  |
