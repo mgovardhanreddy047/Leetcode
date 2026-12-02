@@ -285,6 +285,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0321-create-maximum-number) |
@@ -356,6 +357,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [0225-implement-stack-using-queues](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0705-design-hashset](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0706-design-hashmap) |
 ## Sliding Window
@@ -418,4 +420,8 @@
 | ------- |
 | [0705-design-hashset](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0706-design-hashmap) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
