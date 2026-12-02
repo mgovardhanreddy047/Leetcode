@@ -32,6 +32,7 @@
 | [0204-count-primes](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0318-maximum-product-of-word-lengths](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
+| [0321-create-maximum-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0321-create-maximum-number) |
 | [0705-design-hashset](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0706-design-hashmap) |
 | [0817-linked-list-components](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0817-linked-list-components) |
@@ -186,6 +187,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0321-create-maximum-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0321-create-maximum-number) |
 | [0344-reverse-string](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0876-middle-of-the-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0876-middle-of-the-linked-list) |
@@ -221,6 +223,7 @@
 | ------- |
 | [0179-largest-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0321-create-maximum-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0321-create-maximum-number) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -282,6 +285,7 @@
 | [0155-min-stack](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0321-create-maximum-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0321-create-maximum-number) |
 | [0445-add-two-numbers-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [1598-crawler-log-folder](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Bracket Sequences
@@ -357,6 +361,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0321-create-maximum-number](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0321-create-maximum-number) |
 ## Euclidean Algorithm
 |  |
 | ------- |
