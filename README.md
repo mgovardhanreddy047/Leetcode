@@ -299,6 +299,7 @@
 | [0445-add-two-numbers-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [1598-crawler-log-folder](https://github.com/mgovardhanreddy047/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Bracket Sequences
 |  |
@@ -347,6 +348,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0257-binary-tree-paths) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0589-n-ary-tree-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -355,6 +357,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0388-longest-absolute-file-path](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0388-longest-absolute-file-path) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0589-n-ary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
