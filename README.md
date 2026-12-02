@@ -279,6 +279,7 @@
 | [0143-reorder-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0155-min-stack](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0445-add-two-numbers-ii](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0445-add-two-numbers-ii) |
@@ -343,6 +344,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0705-design-hashset](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0706-design-hashmap) |
