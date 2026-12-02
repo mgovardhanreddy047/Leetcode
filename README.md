@@ -115,6 +115,7 @@
 | [0020-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0032-longest-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0067-add-binary) |
@@ -150,6 +151,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0072-edit-distance) |
@@ -269,6 +271,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0143-reorder-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0316-remove-duplicate-letters) |
@@ -279,6 +282,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0241-different-ways-to-add-parentheses](https://github.com/mgovardhanreddy047/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 ## String Matching
 |  |
